@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>MySql</title>
+</head>
+<body style="background-color: aliceblue;">
+    <h1 style="color: dodgerblue" align='center'>Comandos no MySql</h1>
+    <img id="golfinho" src="https://images.sftcdn.net/images/t_app-icon-m/p/917c77e8-96d1-11e6-8453-00163ed833e7/3780880766/mysql-com-icon.png" alt="mysql" width="100px"><br>
+    <div style="color: dodgerblue">
+        <h2><span style="background-color: paleturquoise;">COMANDOS DDL</span></h2><hr>
+        <h3><span style="background-color: blanchedalmond">CREATE:</span></h3>
+        <ul style="color:rgb(47, 75, 161) ;">
+            <li><strong>CREATE DATABASE:</strong>Cria um banco de dados.</li>
+            <li><strong>CREATE TABLE:</strong>Cria uma tabela.</li>
+        </ul>
+        <div class="terminal">
+            <span class="text-mark">create database</span> escola_mysql;<br>
+            <span class="text-mark">create table</span> estado;<br>
+        </div>
+        <h3><span style="background-color: blanchedalmond">SHOW:</span></h3>
+        <p style="color: black;">Mostra informações sobre o banco de dados e tabelas.</p>
+        <div class="terminal">
+            <span class="text-mark">show database</span>;<br>
+            <span class="text-mark">show tables</span>;<br>
+        </div>
+        <h3><span style="background-color: blanchedalmond">USE:</span></h3>
+        <p style="color: black;"> Utiliza o banco de dados que for citado na linha, ou seja, seleciona o banco de dados.</p>
+        <div class="terminal">
+            <span class="text-mark">use escola_mysql</span>;<br>
+            <span class="text-comment">Database changed</span>
+        </div>
+        <h3><span style="background-color: blanchedalmond">ALTER:</span></h3>
+        <p style="color: black;">Altera dados na tabela,podendo renomeiar, modificar e até excluir.</p>
+        <ul style="color: rgb(47, 75, 161)">
+            <li><strong>ALTER & ADD:</strong> Adiciona uma nova coluna, e abaixo o tipo de dado que o usuário quer. </li>
+            <li><strong>ALTER & DROP:</strong> Exclui uma coluna.</li>
+        </ul>
+        <div class="terminal">
+            <span class="text-mark">alter table</span> estado <span class="text-comment"> add </span> column;<br>
+            <span class="text-mark">alter table</span> estado <span class="text-comment"> drop </span> column nome;<br>
+        </div>
+        <h3><span style="background-color: blanchedalmond">DESCRIBE:</span></h3>
+        <p style="color: black;"> Mostra os detalhes da tabela, como chave-primária, tipo de dado e ID.</p>
+        <div class="terminal">
+            <span class="text-mark">describe</span> estado;<br>
+        </div><br>
+    </div>     
+    <div style="color: royalblue">
+        <h2><span style="background-color: paleturquoise;">COMANDOS DML</span></h2><hr>
+        <h3><span style="background-color: blanchedalmond">INSERT:</span></h3>
+        <p style="color: black;"> Insere um valor a determinada coluna.</p>
+        <div class="terminal">
+            <span class="text-mark">insert into</span> estado(uf) <span class="text-comment"> values </span>('SP');<br>
+        </div>
+        <h3><span style="background-color: blanchedalmond">UPDATE:</span></h3>  
+        <p style="color: black;"> Atualiza dados já existentes, permitindo modificar valores de uma ou mais colunas.</p>
+        <div class="terminal">
+            <span class="text-mark">update</span> estado <span class="text-comment"> set </span>nome = 'São Paulo' <span class="text-comment">where </span> uf = 'SP';<br>
+        </div> 
+        <h3><span style="background-color: blanchedalmond">DELETE FROM:</span></h3>
+        <p style="color: black;"> Remove dados já existentes da tabela.</p>
+        <div class="terminal">
+            <span class="text-mark">delete from</span> escola_mysql;
+        </div><br>
+    </div>     
+    <div style="color: blue">
+        <h2><span style="background-color: paleturquoise;">CLÁUSULAS DE FILTRO:</span></h2><hr>
+        <h3><span style="background-color: blanchedalmond">WHERE:</span></h3>
+        <p style="color: black;">Usado para filtrar dados baseado em uma condição, podendo recuperar, modificar ou deletar certo dados da condição. </p>
+        <h3><span style="background-color: blanchedalmond">AND:</span></h3>
+        <p style="color: black;">Esse operador lógico retorna um valor se ambas as condições forem verdadeiras.</p>
+        <h3><span style="background-color: blanchedalmond">OR:</span></h3>
+        <p style="color: black;">Retorna um valor se pelo menos uma das condições forem verdadeiras.</p>
+        <h3><span style="background-color: blanchedalmond">NOT:</span></h3>
+        <p style="color: black;">Nega a condição, retorna um valor onde certa condição é falsa. </p>
+        <img id="logicos" src="opLogicos.png" alt="operadores" width="300px">
+        <br>
+    </div>  
+    <div style="color: midnightblue">
+        <h2><span style="background-color: paleturquoise;">CONSULTAS E RELACIONAMENTOS:</span></h2><hr>
+        <h3><span style="background-color: blanchedalmond">SELECT:</span></h3>
+        <p style="color: black;">Consulta dados de uma ou mais tabelas.</p>
+        <h3><span style="background-color: blanchedalmond">JOIN:</span></h3>
+        <p style="color: black;">Combina uma ou mais tabelas.</p>
+        <img id="join" src="select.png" alt="selectJoin" width="350px">
+    </div>    
+</body>
+</html>
